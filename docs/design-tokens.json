@@ -1,0 +1,140 @@
+{
+  "name": "WebLovePuglia.cloud Design Tokens",
+  "description": "Complete design token set for WebLovePuglia.cloud brand and UI",
+  "version": "1.0.0",
+  "brand": {
+    "name": "WebLovePuglia.cloud",
+    "tagline": "modern static sites · no-crm",
+    "owner": "Andrea Maggi",
+    "instagram": "@andreamaggi27",
+    "email": "hello@weblovepuglia.cloud",
+    "telephone": "+39-3921333212",
+    "language": "it-IT",
+    "region": "Puglia",
+    "website": "https://www.weblovepuglia.cloud",
+    "adminDomain": "admin.weblovepuglia.cloud"
+  },
+  "color": {
+    "brand": {
+      "primary": { "value": "#FF2D2D", "description": "Brand red — buttons, links, accents" },
+      "primaryRgb": { "value": "255, 45, 45", "description": "RGB components for rgba() usage" },
+      "primaryStrong": { "value": "#FF2D2D", "description": "Hover and emphasis states" },
+      "primaryDark": { "value": "#CC0000", "description": "Darker red — gradient stops, hover" },
+      "primaryLight": { "value": "#FF6B6B", "description": "Light red — hover glows, light accents" },
+      "primaryLighter": { "value": "#FF9999", "description": "Subtle highlights" }
+    },
+    "gradient": {
+      "primary": { "value": "linear-gradient(135deg, #FF2D2D, #CC0000)", "description": "Main brand gradient — titles, logo, buttons" },
+      "light": { "value": "linear-gradient(135deg, #FF6B6B, #FF2D2D)", "description": "Light variant — dark mode title variant" }
+    },
+    "background": {
+      "light": {
+        "primary": { "value": "#fafafa", "description": "Page canvas (light mode)" },
+        "secondary": { "value": "#ffffff", "description": "Cards and panels (light mode)" },
+        "primaryLight": { "value": "#f5f5f5", "description": "Section alternates (light mode)" },
+        "primaryDeep": { "value": "#ffffff", "description": "Nested surfaces (light mode)" }
+      },
+      "dark": {
+        "primary": { "value": "#0a0a0a", "description": "Page canvas (dark mode) — true black" },
+        "secondary": { "value": "#141414", "description": "Cards and panels (dark mode)" }
+      }
+    },
+    "text": {
+      "light": {
+        "primary": { "value": "#CC0000", "description": "Headings h1-h3 (light mode)" },
+        "secondary": { "value": "#262626", "description": "Body text (light mode)" },
+        "tertiary": { "value": "#737373", "description": "Muted metadata (light mode)" }
+      },
+      "dark": {
+        "primary": { "value": "#FF2D2D", "description": "Headings h1-h3 (dark mode)" },
+        "secondary": { "value": "#d4d4d4", "description": "Body text (dark mode)" },
+        "tertiary": { "value": "#737373", "description": "Muted metadata (dark mode)" }
+      }
+    },
+    "neutral": {
+      "50": { "value": "#fafafa" },
+      "100": { "value": "#f5f5f5" },
+      "200": { "value": "#e5e5e5" },
+      "300": { "value": "#d4d4d4" },
+      "400": { "value": "#a3a3a3" },
+      "500": { "value": "#737373" },
+      "600": { "value": "#525252" },
+      "700": { "value": "#404040" },
+      "800": { "value": "#262626" },
+      "900": { "value": "#171717" },
+      "950": { "value": "#0a0a0a" }
+    },
+    "button": {
+      "fillBg": { "value": "#FF2D2D", "description": "Fill button background" },
+      "fillHover": { "value": "#CC0000", "description": "Fill button hover" },
+      "fillBgDark": { "value": "#FF2D2D", "description": "Fill button background (dark mode)" },
+      "fillHoverDark": { "value": "#CC0000", "description": "Fill button hover (dark mode)" }
+    },
+    "logo": {
+      "iconBg": { "value": "#0a0a0a", "description": "Logo icon background (rounded rect)" },
+      "brackets": { "value": "#555555", "description": "Brackets and slash in logo" },
+      "heartGradient": { "value": "linear-gradient(135deg, #FF2D2D, #CC0000)", "description": "Logo heart fill" }
+    }
+  },
+  "typography": {
+    "fontFamilies": {
+      "sans": { "value": "Inter", "stack": "'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif", "description": "Body, UI, navigation, buttons" },
+      "body": { "value": "Inter", "stack": "'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif", "description": "Long-form content" },
+      "mono": { "value": "JetBrains Mono", "stack": "'JetBrains Mono', 'SF Mono', Consolas, monospace", "description": "Code blocks" }
+    },
+    "typeScale": {
+      "h1": { "size": { "mobile": "2.25rem", "desktop": "3rem" }, "weight": 700, "color": "brand.primary" },
+      "h2": { "size": { "mobile": "1.875rem", "desktop": "2.25rem" }, "weight": 700, "color": "brand.primary" },
+      "h3": { "size": { "mobile": "1.5rem", "desktop": "1.875rem" }, "weight": 600, "color": "brand.primary" },
+      "body": { "size": "1rem", "weight": 400 },
+      "small": { "size": "0.875rem", "weight": 400 },
+      "label": { "size": "0.75rem", "weight": 500 },
+      "button": { "size": "0.875rem", "weight": 600 }
+    }
+  },
+  "layout": {
+    "maxScreen": { "value": "1200px", "description": "Main site max width" },
+    "innerScreen": { "value": "800px", "description": "Articles and narrow content" },
+    "sectionPaddingY": { "mobile": "4rem", "desktop": "6rem" },
+    "cardRadius": { "value": "12px", "css": "rounded-xl" },
+    "largeRadius": { "value": "16px", "css": "rounded-2xl" },
+    "buttonRadius": { "value": "12px", "css": "rounded-xl" }
+  },
+  "spacing": {
+    "xs": { "value": "0.75rem", "description": "Button padding x" },
+    "sm": { "value": "1rem", "description": "Card padding, button padding y" },
+    "md": { "value": "1.5rem", "description": "Section padding, card gap" },
+    "lg": { "value": "2rem", "description": "Large section padding" },
+    "xl": { "value": "4rem", "description": "Section vertical padding" }
+  },
+  "motion": {
+    "animationDuration": { "value": "400ms", "css": "duration-400" },
+    "easing": { "value": "ease-in-out" },
+    "scrollReveal": { "library": "AOS", "attribute": "data-aos", "commonValue": "fade-up-xs", "once": true },
+    "buttonHover": { "translateY": "-2px", "shadow": "0px 6px 9px 0 rgba(61, 99, 171, 0.15)" },
+    "darkToggleSun": { "rotate": "360deg" },
+    "darkToggleMoon": { "rotate": "45deg" }
+  },
+  "componentTokens": {
+    "button": {
+      "variants": ["fill", "solid", "outline", "disabled"],
+      "sizes": ["xs", "sm", "md", "lg", "xl"],
+      "defaultSize": "md"
+    },
+    "logo": {
+      "width": { "desktop": "40px", "mobile": "32px" },
+      "aspectRatio": "1:1",
+      "animation": "heartbeat glow pulse"
+    }
+  },
+  "shadow": {
+    "button": { "value": "0px 2px 3px 0 rgba(0, 0, 0, 0.1)", "description": "Default button shadow" },
+    "buttonHover": { "value": "0px 6px 9px 0 rgba(61, 99, 171, 0.15)", "description": "Button hover shadow" },
+    "darkButtonHover": { "value": "0px 6px 9px 0 rgba(0, 0, 0, 0.2)", "description": "Button hover shadow (dark)" }
+  },
+  "borderRadius": {
+    "default": { "value": "12px", "css": "rounded-xl" },
+    "large": { "value": "16px", "css": "rounded-2xl" },
+    "full": { "value": "9999px", "css": "rounded-full" }
+  }
+}

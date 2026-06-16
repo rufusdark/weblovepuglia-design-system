@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2D2D"/>
+      <stop offset="100%" stop-color="#CC0000"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="#0a0a0a"/>
+  <!-- &lt; bracket (left-pointing) -->
+  <path d="M 29 38 L 19 50 L 29 62" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Heart -->
+  <path d="M 42 57 C 42 57, 36 48, 36 43 C 36 38, 44 35, 50 45 C 56 35, 64 38, 64 43 C 64 48, 58 57, 50 64" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 50 45 C 50 45, 50 50, 50 55" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- / (forward slash) -->
+  <path d="M 69 42 L 73 58" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+  <!-- &gt; bracket (right-pointing) -->
+  <path d="M 78 38 L 85 50 L 78 62" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
